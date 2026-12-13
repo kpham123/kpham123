@@ -20,13 +20,10 @@ Hardware Engineering Lead and founder of [Kismet Labs](https://kismetlabs.xyz). 
 
 - 🏠 Homelab on Proxmox, TrueNAS, Ceph, and Kubernetes, written up on the [Kismet Labs blog](https://kismetlabs.xyz/blog/).
 - 🌐 [kismetlabs.xyz](https://kismetlabs.xyz): My site, built with Astro and Tailwind and hosted on Cloudflare Pages.
+- 🤖 AI coding, lifetime tokens: [![Tokscale Tokens](https://tokscale.ai/api/badge/kpham123/svg?metric=tokens&compact=1)](https://tokscale.ai/u/kpham123)
 
 ## Tools
 
 Altium, Allegro, KiCad, LTspice, Keysight ADS, SolidWorks, STM32, Python, Linux, Docker, Ansible, Terraform, Prometheus, Grafana.
 
 Feel free to reach out on kp@kismetlabs.xyz or [LinkedIn](https://linkedin.com/in/kpham123).
-
-## AI coding usage
-
-[![Tokscale Tokens](https://tokscale.ai/api/badge/kpham123/svg?metric=tokens&compact=1)](https://tokscale.ai/u/kpham123)
