@@ -16,10 +16,6 @@ Hardware Engineering Lead and founder of [Kismet Labs](https://kismetlabs.xyz). 
 - 🥽 [HoloLens 2](https://www.cnet.com/tech/mobile/hololens-2-hands-on-this-feels-like-practical-magic/): Mixed-reality headset hardware: cameras, displays, EMI, and power integrity.
 - 🪖 [IVAS](https://en.wikipedia.org/wiki/Integrated_Visual_Augmentation_System): Augmented-reality headset for the US Army, built with Anduril and Microsoft.
 
-## AI coding usage
-
-[![Tokscale Stats](https://tokscale.ai/api/embed/kpham123/svg?template=minimal)](https://tokscale.ai/u/kpham123)
-
 ## For the Fun of It
 
 - 🏠 Homelab on Proxmox, TrueNAS, Ceph, and Kubernetes, written up on the [Kismet Labs blog](https://kismetlabs.xyz/blog/).
@@ -30,3 +26,7 @@ Hardware Engineering Lead and founder of [Kismet Labs](https://kismetlabs.xyz). 
 Altium, Allegro, KiCad, LTspice, Keysight ADS, SolidWorks, STM32, Python, Linux, Docker, Ansible, Terraform, Prometheus, Grafana.
 
 Feel free to reach out on kp@kismetlabs.xyz or [LinkedIn](https://linkedin.com/in/kpham123).
+
+## AI coding usage
+
+[![Tokscale Stats](https://tokscale.ai/api/embed/kpham123/svg?template=minimal&theme=light)](https://tokscale.ai/u/kpham123)
