@@ -29,4 +29,4 @@ Feel free to reach out on kp@kismetlabs.xyz or [LinkedIn](https://linkedin.com/i
 
 ## AI coding usage
 
-[![Tokscale Stats](https://tokscale.ai/api/embed/kpham123/svg?template=minimal&theme=light)](https://tokscale.ai/u/kpham123)
+[![Tokscale Tokens](https://tokscale.ai/api/badge/kpham123/svg?metric=tokens&compact=1)](https://tokscale.ai/u/kpham123)
